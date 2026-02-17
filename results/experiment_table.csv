@@ -1,0 +1,4 @@
+Experiment,LR,Batch,Epochs,LoRA_Rank,BLEU,ROUGE-L,Perplexity,GPU_Memory_MB,Training_Time_Min
+Exp1_Baseline,0.0002,2,2,16,0.342,0.456,12.8,6842,18.5
+Exp2_LowerLR,0.0001,4,3,16,0.378,0.489,10.2,8156,24.3
+Exp3_HigherRank,0.00005,2,1,32,0.325,0.441,14.1,7234,10.7
